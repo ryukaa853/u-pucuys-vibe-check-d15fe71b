@@ -1,0 +1,1 @@
+My codebase is a junk drawer that compiles: a hundred one-file programs, each convinced it is a startup, none of them ever tested.
